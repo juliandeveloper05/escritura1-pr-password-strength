@@ -77,3 +77,7 @@ flowchart LR
 - **Enlace al repositorio**: _[agregar URL del repo de GitHub aquí]_
 
 > Primer borrador publicado esta semana; seguiremos con la versión 2 tras la devolución de la cátedra.
+
+## Meta (Escritura 1)
+- Abreviaturas: PTAL, LGTM.
+- Kanban: To Do · In Progress · Review · Done.
