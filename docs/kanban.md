@@ -1,3 +1,1 @@
-# Kanban del PR: Validación de contraseña y medidor de fortaleza
-
-|
+# Kanban for the PR: Password validation & strength meter
