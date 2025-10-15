@@ -1,19 +1,21 @@
-# Issue: Definir criterios de fortaleza de contraseña
+# Issue: Define password-strength criteria
 
-**Descripción**  
-Acordar reglas de seguridad: longitud mínima, mayúsculas, minúsculas, dígitos y símbolos. Documentarlas para validación y para el medidor.
+**Description**  
+Agree on security rules: minimum length, uppercase, lowercase, digits and symbols. Document rules for validation and for the meter.
 
-**Responsable:** Integrante D
+**Owner:** Member D
 
-**Riesgos**  
-- Reglas laxas → contraseñas inseguras.  
-- Reglas estrictas → fricción en el registro.
+**Risks**
 
-**Criterios de aceptación**  
-- Documento con reglas aprobadas por el equipo.  
-- Casos de ejemplo: débil / media / fuerte.
+- Lax rules → weak passwords.
+- Overly strict rules → friction on sign-up.
+
+**Acceptance criteria**
+
+- A document with agreed rules.
+- Example cases: weak / medium / strong.
 
 **Checklist**  
-- [ ] Longitud mínima acordada (p. ej. ≥ 10)  
-- [ ] Clases de caracteres definidas  
-- [ ] Ejemplos de contraseñas por nivel
+[ ] Minimum length decided (e.g., ≥ 10)  
+[ ] Character classes defined  
+[ ] Example passwords per level

@@ -1,18 +1,21 @@
-# Issue: Escribir pruebas unitarias
+# Issue: Write unit tests
 
-**Descripción**  
-Cubrir util de fortaleza y validación Zod con casos válidos/ inválidos.
+**Description**  
+Add unit tests for the strength calculation utility/hook and for the component’s state transitions.
 
-**Responsable:** Integrante A/QA
+**Owner:** QA / Shared
 
-**Riesgos**  
-- Cobertura insuficiente → bugs en prod.
+**Risks**
 
-**Criterios de aceptación**  
-- Todas las pruebas pasan en CI.  
-- Cobertura objetivo ≥ 90% en módulos nuevos.
+- False confidence if tests don’t cover edge cases.
+
+**Acceptance criteria**
+
+- Tests for rule validation (min length, character classes).
+- Tests for thresholds (weak/medium/strong).
+- Component renders correct labels and colors.
 
 **Checklist**  
-- [ ] Tests para contraseñas débiles/medias/fuertes  
-- [ ] Tests de mensajes de error  
-- [ ] Integración al flujo CI
+[ ] Rule validation tests  
+[ ] Threshold tests  
+[ ] Component rendering tests

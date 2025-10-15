@@ -1,18 +1,20 @@
-# Issue: Documentar cambios en `README.md`
+# Issue: Update `README.md`
 
-**Descripción**  
-Explicar requisitos de contraseña y uso del medidor; añadir ejemplos.
+**Description**  
+Explain password requirements and how the meter works; add examples.
 
-**Responsable:** Integrante A
+**Owner:** Member A
 
-**Riesgos**  
-- Docs desactualizadas o escuetas.
+**Risks**
 
-**Criterios de aceptación**  
-- Nueva sección “Password requirements & UX rationale”.  
-- Ejemplos de contraseñas y capturas si es posible.
+- Outdated or incomplete docs.
+
+**Acceptance criteria**
+
+- New section “Password requirements & UX rationale”.
+- Examples of passwords and screenshots when possible.
 
 **Checklist**  
-- [ ] Sección de políticas de contraseña  
-- [ ] Ejemplos y FAQ breve  
-- [ ] Nota sobre accesibilidad
+[ ] Policy/requirements section  
+[ ] Short examples & FAQ  
+[ ] Accessibility note

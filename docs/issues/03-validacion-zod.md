@@ -1,19 +1,22 @@
-# Issue: Integrar validación con Zod en `registerSchema`
+# Issue: Integrate validation with Zod in `registerSchema`
 
-**Descripción**  
-Aplicar reglas de contraseña al esquema de registro y mostrar errores claros.
+**Description**  
+Apply password rules to the registration schema and surface clear errors.
 
-**Responsable:** Integrante C
+**Owner:** Member C
 
-**Riesgos**  
-- Conflicto con validaciones existentes.  
-- Mensajes de error ambiguos.
+**Risks**
 
-**Criterios de aceptación**  
-- Rechaza contraseñas que no cumplan reglas.  
-- Mensajes localizados y útiles.
+- Conflicts with existing validations.
+- Ambiguous error messages.
+
+**Acceptance criteria**
+
+- Rejects passwords that don’t meet rules.
+- Localized and useful messages.
+- Blocks submit when strength < medium.
 
 **Checklist**  
-- [ ] Esquema Zod actualizado  
-- [ ] Mensajes de error i18n  
-- [ ] Bloqueo de submit si fortaleza < media
+[ ] Updated Zod schema  
+[ ] i18n error messages  
+[ ] Submit blocked if strength < medium

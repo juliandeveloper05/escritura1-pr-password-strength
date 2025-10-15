@@ -1,19 +1,21 @@
-# Issue: Desarrollar componente `PasswordStrengthBar.tsx`
+# Issue: Build `PasswordStrengthBar.tsx` component
 
-**Descripción**  
-Componente visual que indica fortaleza en tiempo real mientras el usuario escribe su contraseña.
+**Description**  
+Visual component that indicates password strength in real time as the user types.
 
-**Responsable:** Integrante B
+**Owner:** Member B
 
-**Riesgos**  
-- Inconsistencias UX/responsive.  
-- Cálculo de entropía mal calibrado.
+**Risks**
 
-**Criterios de aceptación**  
-- Barra/etiquetas cambian dinámicamente.  
-- Se alinea con reglas definidas.
+- UX/responsive inconsistencies.
+- Poorly calibrated entropy scoring.
+
+**Acceptance criteria**
+
+- Bar/labels update dynamically.
+- Matches the defined rules.
 
 **Checklist**  
-- [ ] Hook o util de cálculo de fortaleza  
-- [ ] Estados: Débil/Media/Fuerte  
-- [ ] Accesibilidad (aria-live/labels)
+[ ] Hook/utility for strength calculation  
+[ ] States: Weak / Medium / Strong  
+[ ] Accessibility (aria-live/labels)
